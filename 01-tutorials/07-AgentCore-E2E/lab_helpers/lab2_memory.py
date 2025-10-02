@@ -55,7 +55,9 @@ def create_or_get_memory_resource():
                     }
                 },
             ]
-            print("Creating AgentCore Memory resources. This can a couple of minutes..")
+            print(
+                "Creating AgentCore Memory resources. This can take a couple of minutes..."
+            )
             # *** AGENTCORE MEMORY USAGE *** - Create memory resource with semantic and user_pref strategy
             response = memory_client.create_memory_and_wait(
                 name=memory_name,
@@ -69,8 +71,9 @@ def create_or_get_memory_resource():
             except:
                 raise
             return memory_id
-        except:
-            return None
+        except Exception as e:
+            print(f"Error: {e}")
+            raise e
 
 
 def delete_memory(memory_hook):
@@ -133,9 +136,9 @@ class CustomerSupportMemoryHooks(HookProvider):
                 if all_context:
                     context_text = "\n".join(all_context)
                     original_text = messages[-1]["content"][0]["text"]
-                    messages[-1]["content"][0][
-                        "text"
-                    ] = f"Customer Context:\n{context_text}\n\n{original_text}"
+                    messages[-1]["content"][0]["text"] = (
+                        f"Customer Context:\n{context_text}\n\n{original_text}"
+                    )
                     logger.info(f"Retrieved {len(all_context)} customer context items")
 
             except Exception as e:
