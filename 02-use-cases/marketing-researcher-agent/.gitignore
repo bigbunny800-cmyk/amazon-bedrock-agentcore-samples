@@ -1,0 +1,79 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+*.whl
+
+# Environment files
+.env
+*.env
+.env.local
+.env.production
+
+# IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Test outputs
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Logs
+*.log
+logs/
+
+# Runtime files
+workflows/
+repl_state/
+
+# Output files
+output/*.png
+output/
+output/reports/
+ai_*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Generated reports (except examples)
+*.md
+!README.md
+!LICENSE.md
+
+# AgentCore specific
+.bedrock_agentcore/
+.agentcore/
+
+# Memory and cache
+*.db
+*.sqlite
+*.sqlite3
+memory_cache/
+
+# Temporary files
+tmp/
+temp/
+.tmp/
