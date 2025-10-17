@@ -18,6 +18,7 @@
 - mttanke
 - mvangara10
 - ozhn
+- premaiyer
 - rahullks
 - rameshv29
 - rohillasandeep
@@ -37,5 +38,9 @@
 - Sandeep Raveesh-Babu
 - chintanpatel-ai
 - Evandro Franco
+- greg-aws
 - Frank Dallezotte
+- Omar Elkharbotly
+- Chintan Patel
+- Shreyas Subramanian
 - massi-ang
